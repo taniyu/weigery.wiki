@@ -21,6 +21,7 @@
 | 血圧(低) | dbp | integer | |
 | 脈拍数 | pulse | integer | |
 | BMI | bmi | float | |
+| 測定日 | measurement_date | date | | 
 
 ## Group
 
