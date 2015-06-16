@@ -14,14 +14,14 @@
 
 | 名称 | カラム名 | 型 | 説明 |
 |:----:|:-------:|:--:|:--:|
-| ユーザ | user_id | integer | |
-| 身長 | height | float | |
-| 体重 | weight | float | |
-| 血圧(高) | sbp | integer | |
-| 血圧(低) | dbp | integer | |
-| 脈拍数 | pulse | integer | |
-| BMI | bmi | float | |
-| 測定日 | measurement_date | date | | 
+| ユーザ | user_id | integer |  |
+| 身長 | height | float | not null, default 0 |
+| 体重 | weight | float | not null, default 0 |
+| 血圧(高) | sbp | integer | not null, default 0 |
+| 血圧(低) | dbp | integer | not null, default 0 |
+| 脈拍数 | pulse | integer | not null, default 0 |
+| BMI | bmi | float | not null, default 0 |
+| 測定日 | measurement_date | date | not null | 
 
 ## Group
 
