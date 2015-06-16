@@ -22,4 +22,18 @@
 | 脈拍数 | pulse | integer | |
 | BMI | bmi | float | |
 
+## Group
+
+| 名称 | カラム名 | 型 | 説明 |
+|:----:|:-------:|:--:|:--:|
+| グループ名 | name | string | |
+
+## GroupUsers
+
+| 名称 | カラム名 | 型 | 説明 |
+|:----:|:-------:|:--:|:--:|
+| グループ | group_id | integer | |
+| ユーザ | user_id | integer | |
+
+
 
