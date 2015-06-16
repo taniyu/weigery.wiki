@@ -1,0 +1,11 @@
+# Model情報
+## User
+
+| 名称 | カラム名 | 型 | 説明 |
+|:----:|:-------:|:--:|:--:|
+| 名前 | name | string | |
+| メールアドレス | email | string | |
+| 性別 | sex | integer | 0:男, 1:女 |
+| 誕生日 | birth | date | |
+| ロール | role | integer | 0:一般, 1:管理者 |
+| その他 | | | deviseで作られるもの |
