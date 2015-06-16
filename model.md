@@ -7,5 +7,5 @@
 | メールアドレス | email | string | |
 | 性別 | sex | integer | 0:男, 1:女 |
 | 誕生日 | birth | date | |
-| ロール | role | integer | 0:一般, 1:管理者 |
+| ロール | role | integer | 0:一般, 100:管理者 |
 | その他 | | | deviseで作られるもの |
