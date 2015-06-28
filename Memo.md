@@ -12,7 +12,7 @@
 
 ## グラフと身体情報の関係 実装面メモ
 
-グラフに関係するメソッドをmodule Graphに分けてPhysicalクラスでincludeする場合（たぶんmix-in?)
+グラフに関係するメソッドをmodule Graphに分けてPhysicalクラスでincludeする場合（たぶんmix-in)
 
 ```rb
 group.users.each do |user|
